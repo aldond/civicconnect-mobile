@@ -1,0 +1,35 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.expo/
+.expo-shared/
+web-build/
+*.tsbuildinfo
+expo-env.d.ts
+
+# Native build output
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+google-services.json
+GoogleService-Info.plist
+
+# Logs, editors, OS
+npm-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+.DS_Store
